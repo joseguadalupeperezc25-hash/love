@@ -1,0 +1,310 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    background: linear-gradient(135deg, #f3dce2, #f9e9e6, #ead9e7);
+    font-family: Georgia, serif;
+}
+
+.escena {
+    width: 100%;
+    max-width: 1150px;
+    height: 740px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 25px;
+
+    background:
+        radial-gradient(circle at 75% 35%, #fff8fa 0%, transparent 40%),
+        linear-gradient(140deg, #fffaf4, #fce9ee, #f9e8df);
+
+    box-shadow: 0 20px 60px #87536530;
+}
+
+/* DECORACIONES */
+
+.brillo {
+    position: absolute;
+    color: #d98aa7;
+    animation: flotar 4s ease-in-out infinite;
+    z-index: 2;
+}
+
+.brillo1 {
+    top: 12%;
+    right: 13%;
+    font-size: 32px;
+}
+
+.brillo2 {
+    top: 47%;
+    right: 7%;
+    font-size: 25px;
+    animation-delay: 1s;
+}
+
+.brillo3 {
+    top: 65%;
+    left: 48%;
+    font-size: 22px;
+    animation-delay: 2s;
+}
+
+@keyframes flotar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+/* DEDICATORIA */
+
+.mensaje {
+    position: absolute;
+    z-index: 3;
+    top: 100px;
+    left: 7%;
+    width: 31%;
+    color: #76505b;
+}
+
+.etiqueta {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #c27c96;
+    margin-bottom: 20px;
+}
+
+.mensaje h1 {
+    font-size: 34px;
+    font-weight: normal;
+    line-height: 1.4;
+    color: #a64f70;
+}
+
+.mensaje h1 span {
+    color: #ed547b;
+}
+
+.adorno {
+    font-size: 24px;
+    color: #d77d9d;
+    margin: 20px 0;
+}
+
+.dedicatoria {
+    white-space: pre-line;
+    font-size: 15px;
+    line-height: 1.9;
+    color: #755b60;
+}
+
+.firma {
+    text-align: center;
+    margin-top: 22px;
+    line-height: 1.8;
+    font-style: italic;
+    color: #bd718d;
+}
+
+/* LIENZO DEL ÁRBOL */
+
+#arbol {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* PERRITO SENTADO */
+
+.perrito {
+    position: absolute;
+    z-index: 3;
+
+    /* Debajo del tronco */
+    left: 73%;
+    bottom: 100px;
+
+    width: 135px;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+.perrito svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 8px 7px #80505b30);
+    animation: respirar 3s ease-in-out infinite;
+}
+
+.pie-perrito {
+    margin-top: 0;
+    font-size: 10px;
+    font-style: italic;
+    color: #ad6b84;
+}
+
+@keyframes respirar {
+    0%, 100% {
+        transform: translateY(0) rotate(-1deg);
+    }
+    50% {
+        transform: translateY(-4px) rotate(1deg);
+    }
+}
+
+/* CONTADOR */
+
+.contador {
+    position: absolute;
+    z-index: 5;
+    bottom: 22px;
+    left: 5%;
+    width: 90%;
+    text-align: center;
+    color: #875c68;
+}
+
+.titulo-contador {
+    font-size: 19px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.reloj {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.unidad {
+    min-width: 85px;
+    padding: 12px 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    background: #ffffffb8;
+    border: 1px solid #f1cbd7;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #c77d9220;
+}
+
+.unidad span {
+    font-family: Arial, sans-serif;
+    font-size: 27px;
+    font-weight: bold;
+    color: #bd547c;
+    font-variant-numeric: tabular-nums;
+}
+
+.unidad small {
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #a77c84;
+}
+
+.fecha {
+    margin-top: 12px;
+    font-size: 12px;
+    color: #ad7585;
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 7px;
+    }
+
+    .escena {
+        height: 800px;
+        border-radius: 17px;
+    }
+
+    .mensaje {
+        top: 22px;
+        left: 7%;
+        width: 86%;
+        text-align: center;
+    }
+
+    .etiqueta {
+        font-size: 9px;
+        margin-bottom: 8px;
+    }
+
+    .mensaje h1 {
+        font-size: 26px;
+    }
+
+    .adorno {
+        margin: 8px;
+        font-size: 19px;
+    }
+
+    .dedicatoria {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .firma {
+        margin-top: 8px;
+        font-size: 12px;
+    }
+
+    .perrito {
+        left: 50%;
+        bottom: 125px;
+        width: 105px;
+    }
+
+    .contador {
+        bottom: 14px;
+        left: 2%;
+        width: 96%;
+    }
+
+    .titulo-contador {
+        font-size: 13px;
+        margin-bottom: 9px;
+    }
+
+    .reloj {
+        gap: 6px;
+    }
+
+    .unidad {
+        min-width: 0;
+        flex: 1;
+        padding: 9px 3px;
+        border-radius: 10px;
+    }
+
+    .unidad span {
+        font-size: 19px;
+    }
+
+    .unidad small {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .fecha {
+        font-size: 9px;
+        margin-top: 8px;
+    }
+}

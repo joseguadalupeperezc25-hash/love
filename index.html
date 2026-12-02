@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestro árbol de amor ❤️</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<main class="escena">
+
+    <div class="brillo brillo1">✧</div>
+    <div class="brillo brillo2">♡</div>
+    <div class="brillo brillo3">✦</div>
+
+    <section class="mensaje">
+        <p class="etiqueta">PARA ALGUIEN MUY ESPECIAL</p>
+
+        <h1>Para mi niña linda <span>♥</span></h1>
+
+        <div class="adorno">♡ ✨ ♡</div>
+
+        <p class="dedicatoria">
+Desde que llegaste a mi vida,
+todo tiene un significado más bonito.
+
+Si pudiera elegir un lugar seguro,
+siempre sería a tu lado.
+
+Quiero seguir creando recuerdos
+contigo y que nuestro amor
+siga creciendo cada día.
+
+Gracias por formar parte de mi vida.
+Te amo muchísimo. ❤️
+        </p>
+
+        <p class="firma">
+            Con todo mi cariño,
+            <br>para siempre tú y yo ♡
+        </p>
+    </section>
+
+    <canvas id="arbol"></canvas>
+
+    <!-- Perrito original sentado debajo del árbol -->
+    <div class="perrito">
+        <svg viewBox="0 0 200 190"
+             xmlns="http://www.w3.org/2000/svg"
+             role="img"
+             aria-label="Perrito blanco sentado con orejas negras y collar rojo">
+
+            <!-- Sombra -->
+            <ellipse cx="100" cy="177" rx="57" ry="9"
+                     fill="#9c6874" opacity=".2"/>
+
+            <!-- Cola -->
+            <path d="M139 126 Q174 108 163 88"
+                  fill="none" stroke="#fffdf8"
+                  stroke-width="17" stroke-linecap="round"/>
+
+            <!-- Cuerpo sentado -->
+            <path d="M58 111
+                     Q48 145 65 163
+                     Q82 176 100 165
+                     Q118 176 137 163
+                     Q153 143 140 111
+                     Q128 91 100 96
+                     Q72 91 58 111Z"
+                  fill="#fffdf8"/>
+
+            <!-- Patitas -->
+            <ellipse cx="70" cy="164" rx="23" ry="12"
+                     fill="#fffdf8"/>
+            <ellipse cx="130" cy="164" rx="23" ry="12"
+                     fill="#fffdf8"/>
+
+            <!-- Orejas -->
+            <path d="M65 38
+                     Q37 19 32 56
+                     Q30 91 60 94
+                     Q76 81 75 52Z"
+                  fill="#393239"/>
+
+            <path d="M135 38
+                     Q163 19 168 56
+                     Q170 91 140 94
+                     Q124 81 125 52Z"
+                  fill="#393239"/>
+
+            <!-- Cabeza -->
+            <ellipse cx="100" cy="69" rx="51" ry="47"
+                     fill="#fffdf8"/>
+
+            <!-- Hocico -->
+            <ellipse cx="100" cy="86" rx="28" ry="20"
+                     fill="#fff9f0"/>
+
+            <!-- Ojos -->
+            <ellipse cx="81" cy="65" rx="4.5" ry="5.5"
+                     fill="#30272c"/>
+            <ellipse cx="119" cy="65" rx="4.5" ry="5.5"
+                     fill="#30272c"/>
+
+            <!-- Nariz -->
+            <ellipse cx="100" cy="81" rx="8" ry="6"
+                     fill="#30272c"/>
+
+            <!-- Sonrisa -->
+            <path d="M100 87 Q92 98 84 91
+                     M100 87 Q108 98 116 91"
+                  fill="none" stroke="#59464a"
+                  stroke-width="2" stroke-linecap="round"/>
+
+            <!-- Collar rojo -->
+            <path d="M63 110 Q100 128 137 110"
+                  fill="none" stroke="#e94c70"
+                  stroke-width="8" stroke-linecap="round"/>
+
+            <!-- Corazón del collar -->
+            <path d="M100 120
+                     C86 106 77 120 100 139
+                     C123 120 114 106 100 120Z"
+                  fill="#e94c70"/>
+
+            <!-- Mejillas -->
+            <circle cx="67" cy="83" r="6"
+                    fill="#f6a6b5" opacity=".5"/>
+            <circle cx="133" cy="83" r="6"
+                    fill="#f6a6b5" opacity=".5"/>
+
+        </svg>
+
+        <p class="pie-perrito">Un compañero de nuestro amor ♡</p>
+    </div>
+
+    <section class="contador">
+
+        <p class="titulo-contador">
+            Nuestro amor comenzó hace...
+        </p>
+
+        <div class="reloj">
+
+            <div class="unidad">
+                <span id="dias">0</span>
+                <small>DÍAS</small>
+            </div>
+
+            <div class="unidad">
+                <span id="horas">00</span>
+                <small>HORAS</small>
+            </div>
+
+            <div class="unidad">
+                <span id="minutos">00</span>
+                <small>MINUTOS</small>
+            </div>
+
+            <div class="unidad">
+                <span id="segundos">00</span>
+                <small>SEGUNDOS</small>
+            </div>
+
+        </div>
+
+        <p class="fecha">
+            Desde el 29 de diciembre de 2024 ❤️
+        </p>
+
+    </section>
+
+</main>
+
+<script src="programa.js"></script>
+</body>
+</html>
